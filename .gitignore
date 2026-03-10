@@ -1,0 +1,65 @@
+# ═══════════════════════════════════════════════════════════════
+# Datos crudos INEGI (demasiado grandes, no redistribuibles)
+# ═══════════════════════════════════════════════════════════════
+DENUE/
+shapes/
+DATOS_CENSALES/
+AGEBS/
+
+# ═══════════════════════════════════════════════════════════════
+# Datos intermedios y procesados (se regeneran con el pipeline)
+# ═══════════════════════════════════════════════════════════════
+data/interim/
+data/processed/
+data/raw/
+
+# ═══════════════════════════════════════════════════════════════
+# Virtual environment (se recrea con pip install -r requirements.txt)
+# ═══════════════════════════════════════════════════════════════
+venv/
+
+# ═══════════════════════════════════════════════════════════════
+# Archivos generados pesados (se regeneran con los scripts)
+# ═══════════════════════════════════════════════════════════════
+output/mapa_matching_interactivo.html
+output/diagnostics/mapa_matching.html
+output/psm_pscores.csv
+output/report/mapa_matching_panel.html
+output/report/mapa_matching_poligonos.html
+output/report/overleaf/
+output/report/overleaf_upload.zip
+
+# ═══════════════════════════════════════════════════════════════
+# LaTeX auxiliares (se regeneran al compilar)
+# ═══════════════════════════════════════════════════════════════
+output/report/*.aux
+output/report/*.log
+output/report/*.out
+
+# ═══════════════════════════════════════════════════════════════
+# Python
+# ═══════════════════════════════════════════════════════════════
+__pycache__/
+*.pyc
+
+# ═══════════════════════════════════════════════════════════════
+# Crosswalks y catálogos INEGI (datos pesados)
+# ═══════════════════════════════════════════════════════════════
+crosswalks AGEBS/
+inegi_catvvar/
+
+# ═══════════════════════════════════════════════════════════════
+# Archivos de trabajo (no parte del pipeline)
+# ═══════════════════════════════════════════════════════════════
+matching_WM/
+output/Solicitud_INEGI_Censo_1990_2000_AGEB.docx
+output/report/metodologia_matching.pdf
+/*.pdf
+
+# ═══════════════════════════════════════════════════════════════
+# OS / IDE / Claude
+# ═══════════════════════════════════════════════════════════════
+.DS_Store
+.vscode/
+.idea/
+.claude/
